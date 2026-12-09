@@ -1,0 +1,6 @@
+Mixed-precision multi-scale deformable attention operator
+
+csrc/ms_deform_attn_cuda.cu is derived from the Multi-Scale Deformable Attention implementation
+distributed with MMCV 2.2.0 and Deformable DETR (Copyright (c) 2020 SenseTime, Copyright (c)
+OpenMMLab, Apache License 2.0): feature values and outputs support BF16, FP16, and FP32 while
+sampling coordinates, attention weights, and backward accumulation remain in FP32.

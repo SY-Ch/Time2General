@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "time2general"
+version = "1.0.0"
+description = "Time2General: Unconstrained Temporal Context for Domain-Generalized Video Semantic Segmentation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+
+[tool.setuptools.packages.find]
+include = ["time2general*"]
